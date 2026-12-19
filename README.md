@@ -2,7 +2,7 @@
 
 PrefixOS is a small terminal-only x86_64 operating system built from scratch. It has its own BIOS and UEFI boot chain, 64-bit C kernel, preemptive scheduler, memory manager, RAM file system, ATA/AHCI disk access, RTL8139 network stack, shell, TUI apps, installer, and built-in language interpreters.
 
-The ready-to-boot hybrid ISO is in the project root:
+The ready-to-boot hybrid ISO is in the releases as:
 
 ```
 previx_V1.0.iso
