@@ -1,0 +1,16 @@
+#!/bin/sh
+
+case "$1" in
+    ""|-h|--help)
+        cat <<'USAGE'
+usage: pfx [-i | -s] [command [arg ...]]
+       pfx -u user command [arg ...]
+       pfx -k
+       pfx -v
+USAGE
+        exit 1
+        ;;
+esac
+
+logger -t pfx "pfx called: $*"
+exec sudo -p "[pfx] password for %p: " "$@"
